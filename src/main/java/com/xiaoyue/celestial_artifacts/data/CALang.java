@@ -271,7 +271,12 @@ public class CALang {
 		TWIST_1("You lose 1 [Twist] every %s seconds", 1),
 		TWIST_2("Every [Twist] increases your melee damage by %s", 1),
 		TWIST_3("When you bear the %s curse, increases by %s instead", 2),
-		TWIST_4("Current [Twist]: %s / %s", 2);
+		TWIST_4("Current [Twist]: %s / %s", 2),
+
+		DAWN_0("Every %s seconds, you gain 1 [Dawn]", 1),
+		DAWN_1("Each [Dawn] increases your melee damage by %s", 1),
+		DAWN_2("When you attack, consumes all [Dawn] and grants %s for %s seconds", 2),
+		DAWN_3("Current [Dawn]: %s / %s", 2);
 
 		final Entry entry;
 

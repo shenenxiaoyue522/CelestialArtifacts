@@ -1,4 +1,8 @@
 {
+  "celestial_artifacts.back.dawn_0": "Every %s seconds, you gain 1 [Dawn]",
+  "celestial_artifacts.back.dawn_1": "Each [Dawn] increases your melee damage by %s",
+  "celestial_artifacts.back.dawn_2": "When you attack, consumes all [Dawn] and grants %s for %s seconds",
+  "celestial_artifacts.back.dawn_3": "Current [Dawn]: %s / %s",
   "celestial_artifacts.back.flame": "Arrows you shoot will burn the target for %s seconds",
   "celestial_artifacts.back.leech": "When you have the %s effect, heal for %s of your melee damage dealt",
   "celestial_artifacts.back.twist_0": "Every time you kill a mob, you gain 1 [Twist]",
@@ -272,6 +276,7 @@
   "item.celestial_artifacts.cursed_protector": "Cursed Protector",
   "item.celestial_artifacts.cursed_talisman": "Cursed Talisman",
   "item.celestial_artifacts.cursed_totem": "Cursed Totem",
+  "item.celestial_artifacts.dawn_scabbard": "Dawn Scabbard",
   "item.celestial_artifacts.deer_inscribed_amulet": "Deer Inscribed Amulet",
   "item.celestial_artifacts.deers_mercy_amulet": "Deers Mercy Amulet",
   "item.celestial_artifacts.demon_curse": "Demon Curse",

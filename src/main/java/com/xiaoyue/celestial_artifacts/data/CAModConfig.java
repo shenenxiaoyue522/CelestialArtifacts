@@ -131,6 +131,11 @@ public class CAModConfig {
 			public final ForgeConfigSpec.IntValue leechScabbardBladeInterval;
 			public final ForgeConfigSpec.IntValue titanScabbardBladeInterval;
 			public final ForgeConfigSpec.IntValue twistedScabbardBladeInterval;
+			public final ForgeConfigSpec.IntValue dawnScabbardInterval;
+			public final ForgeConfigSpec.DoubleValue dawnScabbardAttack;
+			public final ForgeConfigSpec.IntValue dawnScabbardMaxStack;
+			public final ForgeConfigSpec.IntValue dawnScabbardBladeDuration;
+			public final ForgeConfigSpec.DoubleValue dawnScabbardAttackSpeed;
 
 			private Back(ForgeConfigSpec.Builder builder) {
 				builder.push("back");
@@ -183,6 +188,17 @@ public class CAModConfig {
 						.defineInRange("twistedScabbardAtkSpeed", 0.25, 0, 1);
 				twistedScabbardHealRate = builder.comment("Twisted Scabbard: healing rate penalty")
 						.defineInRange("twistedScabbardHealRate", 0.5, 0, 1);
+
+				dawnScabbardInterval = builder.comment("Dawn Scabbard: interval in seconds to gain one stack of Dawn")
+						.defineInRange("dawnScabbardInterval", 5, 1, 1000);
+				dawnScabbardAttack = builder.comment("Dawn Scabbard: melee damage bonus per stack of Dawn")
+						.defineInRange("dawnScabbardAttack", 0.1, 0, 100);
+				dawnScabbardAttackSpeed = builder.comment("Dawn Scabbard: attack speed bonus")
+						.defineInRange("dawnScabbardAttackSpeed", 0.2, 0, 100);
+				dawnScabbardMaxStack = builder.comment("Dawn Scabbard: maximum number of stacks")
+						.defineInRange("dawnScabbardMaxStack", 99, 1, Integer.MAX_VALUE);
+				dawnScabbardBladeDuration = builder.comment("Dawn Scabbard: Reinforced Blade duration in seconds after attacking")
+						.defineInRange("dawnScabbardBladeDuration", 2, 0, 100);
 
 				builder.pop();
 			}

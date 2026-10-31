@@ -20,6 +20,7 @@ import com.xiaoyue.celestial_artifacts.content.core.token.CAAttackToken;
 import com.xiaoyue.celestial_artifacts.content.core.token.InvulToken;
 import com.xiaoyue.celestial_artifacts.content.core.token.SetTokenFacet;
 import com.xiaoyue.celestial_artifacts.content.core.token.TokenFacet;
+import com.xiaoyue.celestial_artifacts.content.curios.back.DawnScabbard;
 import com.xiaoyue.celestial_artifacts.content.curios.back.LeechScabbard;
 import com.xiaoyue.celestial_artifacts.content.curios.back.TwistedScabbard;
 import com.xiaoyue.celestial_artifacts.content.curios.body.ForestCloak;
@@ -100,7 +101,7 @@ public class CAItems {
 			STAR_NECKLACE, CROSS_NECKLACE, GALLOP_NECKLACE, FANG_NECKLACE, PRECIOUS_NECKLACE,
 			HOLY_NECKLACE, HEIRLOOM_NECKLACE, EMERALD_NECKLACE, ENDER_PROTECTOR, RED_HEART_NECKLACE, LOCK_OF_ABYSS, SPIRIT_NECKLACE, TREASURE_HUNTER_NECKLACE,
 			SEA_GOD_CROWN, PRAYER_CROWN, ABYSS_CORE, GUARDIAN_EYE, EVIL_EYE, SPIRIT_CROWN, SAKURA_HAIRPIN, YELLOW_DUCK, ANGEL_DESIRE,
-			MAGIC_ARROW_BAG, FLAME_ARROW_BAG, SPIRIT_ARROW_BAG, IRON_SCABBARD, LEECH_SCABBARD, TITAN_SCABBARD, TWISTED_SCABBARD,
+			MAGIC_ARROW_BAG, FLAME_ARROW_BAG, SPIRIT_ARROW_BAG, IRON_SCABBARD, LEECH_SCABBARD, TITAN_SCABBARD, TWISTED_SCABBARD, DAWN_SCABBARD,
 			CATASTROPHE_SCROLL, CHAOTIC_ETCHING, ORIGIN_ETCHING, LIFE_ETCHING, TRUTH_ETCHING, DESIRE_ETCHING, NIHILITY_ETCHING, END_ETCHING;
 
 	static {
@@ -727,6 +728,13 @@ public class CAItems {
 									() -> -CAModConfig.COMMON.back.twistedScabbardHealRate.get()),
 							TwistedScabbard.TOKEN
 					));
+
+			// 晨曦剑鞘
+			DAWN_SCABBARD = back("dawn_scabbard", () ->
+					ModularCurio.builder().rarity(Rarity.EPIC).build(
+							AttrFacet.multBase(() -> Attributes.ATTACK_SPEED,
+									CAModConfig.COMMON.back.dawnScabbardAttackSpeed::get),
+							DawnScabbard.TOKEN));
 		}
 
 		// curses and etching
