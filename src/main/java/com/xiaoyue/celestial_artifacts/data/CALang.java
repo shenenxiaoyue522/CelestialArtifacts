@@ -275,7 +275,7 @@ public class CALang {
 
 		DAWN_0("Every %s seconds, you gain 1 [Dawn]", 1),
 		DAWN_1("Each [Dawn] increases your melee damage by %s", 1),
-		DAWN_2("When you attack, consumes all [Dawn] and grants %s for %s seconds", 2),
+		DAWN_2("When attacking, consumes all [Dawn] and gains %s", 1),
 		DAWN_3("Current [Dawn]: %s / %s", 2);
 
 		final Entry entry;

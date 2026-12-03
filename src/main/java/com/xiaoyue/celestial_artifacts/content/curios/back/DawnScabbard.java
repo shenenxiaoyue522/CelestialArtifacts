@@ -1,5 +1,6 @@
 package com.xiaoyue.celestial_artifacts.content.curios.back;
 
+import com.xiaoyue.celestial_artifacts.content.core.effect.EffectFacet;
 import com.xiaoyue.celestial_artifacts.content.core.modular.TextFacet;
 import com.xiaoyue.celestial_artifacts.content.core.token.BaseTickingToken;
 import com.xiaoyue.celestial_artifacts.content.core.token.CAAttackToken;
@@ -83,7 +84,7 @@ public class DawnScabbard extends BaseTickingToken implements NetworkSensitiveTo
 	public void addText(@Nullable Level level, List<Component> list) {
 		list.add(TextFacet.wrap(CALang.Back.DAWN_0.get(TextFacet.num(interval()))));
 		list.add(TextFacet.wrap(CALang.Back.DAWN_1.get(TextFacet.perc(atk()))));
-		list.add(TextFacet.wrap(CALang.Back.DAWN_2.get(TextFacet.eff(CCEffects.BLADE_MODIFIER.get()), TextFacet.num(bladeDuration()))));
+		list.add(TextFacet.wrap(CALang.Back.DAWN_2.get(EffectFacet.getDesc(new MobEffectInstance(CCEffects.BLADE_MODIFIER.get(), bladeDuration())))));
 		list.add(TextFacet.wrap(CALang.Back.DAWN_3.get(TextFacet.num(dawn), TextFacet.num(maxStack())).withStyle(ChatFormatting.YELLOW)));
 	}
 
